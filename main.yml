@@ -1,0 +1,16 @@
+# githubactions name: Hello World
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:  # lets you run it manually from the Actions tab
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest   # change to 'self-hosted' if you're using your own runner
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Say hello
+        run: echo "Hello World from GitHub Actions
